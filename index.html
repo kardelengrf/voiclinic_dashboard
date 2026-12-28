@@ -217,6 +217,18 @@ h3{font-size:15px;font-weight:600;margin:0}
 .msg.ok{background:var(--green-100);color:var(--green-900)}
 .msg.err{background:#FFF1F0;color:#820014}
 .msg.violet{background:var(--violet-100);color:var(--violet-900)}
+.clb{align-items:center;margin-bottom:16px}.clb .bd{flex:1;min-width:0}
+.clsteps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:4px 0 14px}.clsteps i{height:4px;border-radius:2px;background:var(--line2)}.clsteps i.on{background:var(--blue)}
+.cl-sum p{margin:0 0 6px;display:flex;gap:8px;align-items:flex-start;font-size:13.5px}.cl-sum p:last-child{margin:0}.cl-sum .i{flex-shrink:0;margin-top:2px}
+.cl-where{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13.5px}.cl-where li{display:flex;gap:8px;align-items:center}
+.cl-review{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:12px}.cl-review li{display:flex;gap:12px;align-items:flex-start}.cl-review li>.i{flex-shrink:0;margin-top:3px}.cl-review b{display:block;font-size:14.5px}.cl-review span{font-size:13px;color:var(--text2)}
+.cl-ch{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0;font-size:13.5px}
+.cl-task{display:flex;align-items:center;gap:10px;width:100%;padding:8px 0;border:0;background:none;text-align:left;font:inherit;font-size:13.5px;cursor:pointer;box-shadow:inset 0 -1px 0 var(--line2)}.cl-task>span:not(.pill){flex:1;min-width:0}.cl-task .pill{flex:none}.cl-task .i{flex-shrink:0}
+.cl-notice{margin:0;font-size:13.5px;line-height:1.55;background:var(--canvas);padding:12px;border-radius:10px}
+.mday.closed,.wcol.closed{background-image:repeating-linear-gradient(135deg,transparent 0 8px,rgba(114,46,209,.07) 8px 16px)}
+.clos{font-size:10.5px;font-weight:600;color:var(--violet-900);background:var(--violet-100);border-radius:6px;padding:1px 6px;align-self:flex-start}
+.wcolh .clos{display:block;margin:4px auto 0;align-self:center;width:max-content}
+
 .msg .bd{flex:1;min-width:0}
 
 /* Queue (dashboard) */
@@ -468,7 +480,7 @@ h3{font-size:15px;font-weight:600;margin:0}
 </head>
 <body>
 <div class="devbar" role="toolbar" aria-label="Device"><span class="lbl"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAABhCAYAAAAeJqnsAAAMUElEQVR42u2de4xcdRXHP3PnbmthWwqlRVJF4qPCRqWFSPEBVkV5a1UEA4Q3DQoiki2IosFoRZRHaghGqFHqg1DUSC0lxWoBW1Aqj4K2CjYipdoCpbS0S9udmesf5xzmt8Nsd3bmzr2/O3t/yWQ3s5uZe+/5nu95/s6vMHZyD/nychWAIlDRl60QOACYAvQAbwPeAuwH7AnsAUTAK8BW4DngUeBPwMNAGQjsMws5ALxbgQq/7Lx3IHAUMAM4HHgzMG6Yn1sGVgE3AL/Q78gB4LHgJwInAacAR6pmu6uimh6ZMJ2ftiLnZ9H5+zxgFhCE+XP3guoDR/DvBs5Xwb/R+b+SCtKAUqgj8HqfXcsCZf389cDVOQOku4qO4A8CrgQ+B4xyhO6yQxzLWKMfOLQ4etzEXAzpOXhlYCwwB7gVeK8Ku+QwQ5zCt++uKMj6cgCkY+tNC08AFgCfVIH0O+AoJADCMPcB0qH8LuA64BJ9v1//lpQ8zH84IAdAcitUaj8QmK+evVF9WnJ4Qw6AZIU/A/glsL9qfdrPf0eQyyYx4X8WuMcT4Vt+4JkcAMkI/2x19karD5C25hsAlodDJA6iXIaxCP8nTrzvg9JZJHJXWJNoKNcBhP0topp+zFdjwj/VQ+EbA90PPBTiVIZU0GP191fVVpXrhDLkYNhtqFcCPqrefoXG0rZJUn8ZuAKohHqBhwOfBw4D9tGL3Q5sBNYCj+jrb0iJMQfD4NRaRkq1C5DkTtkTzUeBOQroBf4CFAtjJ/ecBPyKav55d2sdsBxYDCwFNtSAYSQDwbR8T31G79EHXvTk+vpVxrcilcAQKBfGTu55HDgE2Ol4p2bzI0egQc3NbAKWILXle6kWLop1zMZIsvt3IJU8H+J8V/O7gN8BM6nWA6IA6SSJ9B/c4oMJPNSX0Vu/fuAE4DTgbmAlcAEwxhF+cQQJ3+z+bI+F/yBSaRyg2IHa+AID2452Z+NCh+5LKvCpwC3qJ5zpRBRJFDV8EH5Z/ag5ntG+1R3+AXwC6KuVdQBc22TMb1UrY4YScDBwm9rAj+j7UQezgZnKMRrudXnk8VdUWTeo8Dc5iltF7+hxE58CJgFHALuaFFbBCScrSJPiWcC+wEMaUoYNskzW7H4Z+D7SvtXvCdhNmXcCJyK9gGE936w4etzEojpzPUg7UqkFFNe2N00HPgU8Cfy7w5jAqP9o4GaH+gseCN+SPWdrxBY6TvrrAGB0cacywXRe32zYTDxc0C+dBJyhLLDCAUmWw0V7Lt3qWe/t3Lcvdv97wI27E74LALuhu4GXFdVhDEmMwMmEHYPUwhfrBWUZBGZLv6XUX/aE3Uz4i4BzB6P9AUh2mkJd+j5KnZq3xhTSRE4WaqmGSpszmjOwa56m/k3oieNX0WtbjTSbbG4kugsGsR0PAO8HlimiSjFQZpeC6Wjg95p/8EVzhkv9IXATUt6NPBF+AdgGnAy8xMAaT0MAcBMHRaQOcJxmtuIAgT24XUjNYYlGCVkCgTHkaaogvsT8tl9gFrCmEepnCKfFhLJLs0c/UhDEQdfGBIeoPzARvwomQ8X8e6vtr3gS75dU4NcAtw/l9DUKABhYw76wEY9ymEzQj/TBLwbGOyj2WfsrwNeQzZkVD67XnL4/Al9txqdqdF9AiPSzjQc+4HjxrT7QErLRcRrSLOm78A9G9tW1Y8NGs07fRuB4ZDcww42sGgWApXPvQbJ8h8UMgin6ub/11B+wkHW+giBt7Y8cxvwM8Dh10rytmoDaLzTEnQcsjNkx7Nes1XUeOoVGq8erU+yD42fR2jc1omrY6WuWAWrDoEXAx4E3xeTAGRN8ENiClC67SL92YPc7SqOhSTXvp233z2tF+DQhOPN8X0EaC9Y1Sz2DaFpJnc1T8aOmbvf2JaTDJ+1oxUzPC8qY9l6UFABc5+M54HSqJd8oBm2zOPs2ZZhSiiCwa3m7ev4+hKpm989X5QtaVb6gBRoKkbkzva3S0CCUu0BzBWnYXLdg9QNkHEvaGT9ThpvUB4vlmQcxXNBcTUDE5RSa5u2lUcc7UnAMzRzN8sTxM7u/Bmk7C2JSuJZnBBmAupG+wCkxUqWxzD+BDwP/I5nikX3HQXpPY0i32ONuyDkSbeeO6zm0KihzCrciNf8dzSQjhtDCdyoTTEqACYz2u5XVuj2gflOEb6jwwziVIE5NXQl8JWYtLVKtG9yL7Kxt1+ZK0/IKUgqfSvotXkb9y4DvtoMBg5hROhep93fFeKGhA4I/IIMR444O3L2RNyIlVR+2cNsOrVnOe5GPAIgcc3COxqkthyg1ILCu4wfUJ7BUdBDDZ1sz683ApZ7kICzcvgz4V4z5loEUG+OQKKsXbEFm0J1MvDlzNzo4Helxf1C/N2zC9wicz9xHcw9neSJ8Y9SF6vXHavfbBQAcYawC3qWvcswgMFAdg2zGWIVUxCxJ4nbmFmpe7vY286yPBX6tHrYvmh8ALyLTw5qq8iVtAurZrkup9qVFbbjmElKgWYlseOxh4G4l115Gjpkq6c+pSAnacg2+bOcyAHwZyba2hfrjygMMFUtfgGwZa1cixY0IdgD3Ia1mK4BnkA5ncxjHIY0c05FO3o9RLTj50oxi97NIr7HteY92joq1i1+oN9MuEEROuOSuF9UZ7UO2bE9AehDdmN6nfXzGVpuVndbT+J5NLwFgSZX9kcESe7VZ09yMWThI8sba093RN74s0/5zgJ+SUMt8O0fFWlSwFdmjdhzt7aQp1ISFkRPeVer8j4/CX4SMbglJaL9Eu6eFu5q2XO2vT7Trw7L8yRakN/LZJKi/nVFAPbtWAi5SVMcdFWR9mVm8AvhPu73+JE1AbW5gvTphR5CNfQBJUv99yODoxLfKJXVghDtA6TFkz2FlhIPAPbhhGjLFIyDhPsggwZu1XsLZuRl4zfYXge+o8Iuk0ASb5IERFhWsBg5FCjsj1RQY9T+GNHcWSKkDOumHb0xwmbLBSGUCE/hFagJI6zkkDQCjvbXIBIsinTc3aKhlYfBcZL5AqjMS0jg1zBzCMUglbyQ5hHaf65B5TNtoQ5OHzwzgmoHtwOUjzAzYvV+MZEhTv/e0tM6aO3+DtHkllvr0wPG7HRks5cV4nLR3uILUvXd0OBO4W7p68WhAVtr73IrIDMEfdrhDaAD4OvDfNMM+H5zAegCcAPxdf5qj2GnUvwL4kAMILxgg7ZNDrRCyTZ3CE+ms5JBbDJuJzO0N8IjpfHjQZgpuAR7tMIfQ7u164Akf7y3wTEt68WPuXpzCfwr4NjFu6Ow0ALhh4TINDTvh1BE37d3na5QTePjArkIGS2c5LDTH705k/rK3gPbp+HirFr4A7KEecxYdQgv5NgOfps0bOzqJAdyHdy3xzh9KI7K5Mgv3EHj48GzewNUZNANG/Q8DP6Y644AcAMNngfnAXzMUFhp4d1FtgPUevIHHD7KkNJq1sO8GBW4mzJdPTmA9h3At2Wgfc2P+Mxi4GSVngBaZYDb+t4/ZtV6CpLQhI76LzwBwtWqux5Rqjt8dyByjTCWx0q4GNgrQ8Ui1cD/8ah+zbV2bkFGyG/Go1Jt1BnAf8EvIZGzfzIDF/LPxsNLXCQBww8J5yFx8X8JCo/4lyHyhTNYvsgAANyycbabLk2vaDnyRDNctspJnt2rhUnW20tY2u56rgKezSP1ZcQJrwRoh49ufIL2Tuo36lyEnpGe6dO1rImgw2i0is39GAzNIPjlkNL8VmXv0cpZi/iybgFqH8BpkinjSR9Ib9fciWcrMUn9WAWDO16vIMS5Jap9NIvs5UunriN7FLJmAWlPwNDI4eloCpsDs/hqkyaOfDtnDkNX2a0vAXA48T3vTxMY6O5AZxV7s6RvpALAM4QbgC7Qv/Ro5dv9CZKBDR+1jzKIJcIUTIjWCfYH3Ec9ppu4qIQdYzSHes5NzBmiDV/5n4ju4yhX+PCTh05E7mLMOABuusBM4BRkQ3eppJTZOtgv4GXJahyV7ohwAfvoDRaQD9wTkdLFmqdqA04Wcz3em41905Nb1TtmEaaZgNXKQxLOOOag0CCL3HKJepMgTkPIIlxwAwwfBk8jpH0sUBBYiuodIuAdIGIN0AY8g+f3rR4LwOw0ABoJAGeBY4FwkZVxU7Q5qXkWHOS5Gxtje74Cm42cXZakaOFxgm/Z2I6PqZyIHMUxS4T6PnGNwF3KoRZ+FxnT+vKLX1v8BNKWQ7XubAukAAAAASUVORK5CYII=" alt="">Voiclinic Prototype</span>
-<div class="seg2"><button data-dev="desktop"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Desktop</button><button data-dev="tablet"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M11 18h2"/></svg>Tablet</button><button data-dev="mobile"><svg class="i" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Mobile</button></div><span class="dim" id="devdim"></span></div>
+<div class="seg2"><button data-dev="desktop"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Desktop</button><button data-dev="tablet"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M11 18h2"/></svg>Tablet</button></div><span class="dim" id="devdim"></span></div>
 <div class="stage" id="stage"><div id="app" style="height:100%"></div><div class="toast" id="toast" role="status" aria-live="polite"></div></div>
 <script>
 (function(){
@@ -709,6 +721,36 @@ let APPTS=(()=>{let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
   return out})();
 const hm=m=>`${pad(Math.floor(m/60))}:${pad(m%60)}`;
 
+/* =====================================================================
+   Practice closures · one date range drives online booking, rebooking
+   tasks and the patient notice. Booking channels are simulated.
+   ===================================================================== */
+const BOOKDEF={
+  doctolib:{name:'Doctolib',abbr:'DL',kind:'Online booking portal',note:'Doctolib runs partner interfaces with practice software, for example tomedo (announced 2022). A Voiclinic connection would need such a partner agreement. This prototype assumes one and simulates it.'},
+  drflex:{name:'Dr. Flex',abbr:'DF',kind:'Online booking for dental practices',note:'Simulated. Whether Dr. Flex offers an interface to third parties has not been verified.'},
+  jameda:{name:'jameda',abbr:'JA',kind:'Doctor directory with online booking',note:'Simulated. Whether jameda offers an interface to third parties has not been verified.'}};
+let BOOK={doctolib:{conn:'connected'},drflex:{conn:'connected'},jameda:{conn:'disconnected'}};
+const bookOn=()=>Object.keys(BOOK).filter(k=>BOOK[k].conn==='connected');
+const bookNames=ks=>ks.map(k=>BOOKDEF[k].name).join(' and ')||'no channel';
+const SUBS=[{n:'Zahnarztpraxis Dr. M. Okafor',phone:'030 4402 1187',addr:'Schönhauser Allee 58, 10437 Berlin'}];
+const nextWd=s=>{let x=addDays(s,1);while(!isWd(x))x=addDays(x,1);return x};
+const wdCount=(a,b)=>{let n=0;for(let x=a;x<=b;x=addDays(x,1))if(isWd(x))n++;return n};
+const apptsIn=(a,b)=>APPTS.filter(x=>x.day>=a&&x.day<=b&&x.st==='confirmed'&&x.day>=TODAY);
+const noticeText=v=>`Our practice is closed from ${fmtShort(v.from)} to ${fmtShort(v.to)}. For urgent dental problems, please contact ${v.sn||'[substitute practice]'}${v.saddr?`, ${v.saddr}`:''}, phone ${v.sphone||'[phone]'}. We are back for you on ${fmtShort(nextWd(v.to))}. Online booking reopens then.`;
+const clStatus=c=>c.cancelled?'cancelled':c.ended||TODAY>c.to?'ended':TODAY<c.from?'planned':'active';
+const CLST={planned:['Planned','info'],active:['Closed now','warn'],ended:['Ended','muted'],cancelled:['Cancelled','muted']};
+const closedOn=day=>CLOSURES.find(c=>!c.cancelled&&!c.ended&&day>=c.from&&day<=c.to);
+function rebookTasks(c,appts){return appts.map(a=>addTask({title:`Rebook ${pat(a.pid).n} · ${fmtShort(a.day)}, ${hm(a.start)}`,pid:a.pid,owner:ME,due:TODAY>addDays(c.from,-3)?TODAY:addDays(c.from,-3),prio:'High',appt:a.id,closure:c.id,
+  note:`Booked before ${c.name} was planned. Offer a new slot and move the appointment. Voiclinic never cancels it automatically.`}).id)}
+let CLOSURES=(()=>{const from=addDays((x=>{while(D(x).getDay()!==1)x=addDays(x,-1);return x})(TODAY),14),to=addDays(from,4);
+  const keep=APPTS.filter(a=>a.day>=from&&a.day<=to).slice(0,3).map(a=>a.id);
+  APPTS=APPTS.filter(a=>!(a.day>=from&&a.day<=to)||keep.includes(a.id)); /* most were moved when the closure was first planned */
+  const s=SUBS[0],c={id:'CL-7',name:'Winter break',from,to,sn:s.n,sphone:s.phone,saddr:s.addr,channels:['doctolib','drflex'],publishedAt:ago(6,10,15),by:ME,tasks:[]};
+  c.notice=noticeText(c);return [c]})();
+CLOSURES[0].tasks=rebookTasks(CLOSURES[0],APPTS.filter(a=>a.day>=CLOSURES[0].from&&a.day<=CLOSURES[0].to));
+TASKS.filter(t=>t.closure).slice(0,1).forEach(t=>t.status='done');
+TASKS.sort((a,b)=>(a.status==='done')-(b.status==='done'));
+
 /* Analytics (synthetic history) */
 const HIST=(()=>{let seed=3;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;const out=[];
   for(let d=-29;d<=0;d++){const day=addDays(TODAY,d),w=isWd(day);const total=w?Math.round(9+rnd()*8):Math.round(rnd()*3);
@@ -807,6 +849,7 @@ function dashboardView(){const h=new Date().getHours(),greet=h<12?'Good morning'
   const byCat=CATS.map(c=>[c,openR.filter(r=>r.cat===c).length]),cmax=Math.max(1,...byCat.map(x=>x[1]));
   return `<div class="page">${head({title:`${greet}, ${staff(ME).n.split(' ').pop()}`,lead:`<span class="livedot" aria-hidden="true"></span>${esc(PRACTICE.name)} · ${fmtShort(TODAY)}. ${openR.filter(r=>r.status==='new').length} new requests are waiting for triage.`,
     actions:`<button class="btn" data-action="newTask">${ic('plus')}New task</button><button class="btn primary" data-action="nav" data-view="requests">${ic('inbox')}Open inbox</button>`})}
+  ${closureBanner()}
   <div class="kstrip">
     <div class="ks"><button data-action="nav" data-view="requests"><span>Open patient requests</span><b>${openR.length}</b><em>${openR.filter(r=>!r.owner).length} unassigned</em></button></div>
     <div class="ks"><button data-action="goPatients" data-intake="pending"><span>Pending intakes</span><b>${pend.length}</b><em>${stage.completed} ready to review</em></button></div>
@@ -848,14 +891,14 @@ function intHealth(k){const c=INT[k],errs=LOG[k].filter(e=>e.st==='err').length;
 /* =====================================================================
    Patient Requests
    ===================================================================== */
-const RTABS=[['open','Open',r=>isOpenReq(r)],['new','New',r=>r.status==='new'],['in_progress','In progress',r=>r.status==='in_progress'],['waiting','Waiting on patient',r=>r.status==='waiting'],['completed','Completed',r=>r.status==='completed'],['all','All',()=>true]];
+const RTABS=[['open','Open',r=>isOpenReq(r)],['new','New',r=>r.status==='new'],['in_progress','In progress',r=>r.status==='in_progress'],['waiting','Waiting on patient',r=>r.status==='waiting'],['completed','Completed',r=>r.status==='completed'],['all','All',()=>true],['closure','During closure',r=>!!r.closure]];
 function filteredReqs(){const f=S.rq,tab=(RTABS.find(t=>t[0]===f.tab)||RTABS[0])[2],q=f.q.trim().toLowerCase();
   return REQUESTS.filter(r=>tab(r)&&(!f.cat||r.cat===f.cat)&&(!f.prio||r.prio===f.prio)&&(!f.owner||(f.owner==='none'?!r.owner:r.owner===f.owner))
     &&(!q||[r.id,pat(r.pid).n,r.cat,r.msg].join(' ').toLowerCase().includes(q))).sort((a,b)=>b.at-a.at)}
 function requestsView(){const f=S.rq,rows=filteredReqs(),base=r=>(!f.cat||r.cat===f.cat)&&(!f.prio||r.prio===f.prio)&&(!f.owner||(f.owner==='none'?!r.owner:r.owner===f.owner));
   const cols='70px minmax(0,1.2fr) minmax(0,1.3fr) 130px 84px 150px minmax(0,1fr) 110px 16px',colsT='minmax(0,1.3fr) minmax(0,1.2fr) 80px 150px 96px';
   return `<div class="page">${head({title:'Patient Requests',lead:'Requests from the website, email and phone callbacks in one inbox. Open a request to triage it and run the intake.'})}
-  ${tabs2(RTABS.map(([id,l,fn])=>[id,l,REQUESTS.filter(r=>fn(r)&&base(r)).length]).concat([['callbacks','Callbacks',cbOpen().length]]),f.tab,'rqTab')}
+  ${tabs2(RTABS.filter(t=>t[0]!=='closure'||REQUESTS.some(r=>r.closure)).map(([id,l,fn])=>[id,l,REQUESTS.filter(r=>fn(r)&&base(r)).length]).concat([['callbacks','Callbacks',cbOpen().length]]),f.tab,'rqTab')}
   ${f.tab==='callbacks'?callbacksList():`<div class="toolbar">
     <label class="search"><span class="sr">Search requests</span>${ic('search')}<input id="rq-q" type="search" placeholder="Search name, ID or message" value="${esc(f.q)}" data-filter="rq.q"></label>
     <select class="sel" data-filter="rq.cat" aria-label="Category"><option value="">All categories</option>${CATS.map(c=>`<option ${f.cat===c?'selected':''}>${c}</option>`).join('')}</select>
@@ -1079,16 +1122,19 @@ function calendarView(){const c=calState();let body='';
   if(c.mode==='month'){const a=D(c.anchor),first=iso(new Date(a.getFullYear(),a.getMonth(),1));let s=monday(first);const cells=[];
     for(let k=0;k<42;k++){const d=addDays(s,k);if(k===35&&D(d).getMonth()!==a.getMonth())break;cells.push(d)}
     body=`<div class="month">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>`<div class="dh">${x}</div>`).join('')}${cells.map(d=>{const aps=APPTS.filter(x=>x.day===d).sort((x,y)=>x.start-y.start);
-      return `<button class="mday ${D(d).getMonth()!==a.getMonth()?'out':''} ${d===TODAY?'today':''}" data-action="calDay" data-id="${d}" aria-label="${fmtShort(d)}, ${aps.length} appointments"><span class="dn">${D(d).getDate()}</span>${aps.slice(0,2).map(x=>`<span class="ap">${hm(x.start)} ${esc(pat(x.pid).n.split(' ')[1])}</span>`).join('')}${aps.length>2?`<span class="more">+${aps.length-2} more</span>`:aps.length&&DEV==='mobile'?`<span class="more">${aps.length}</span>`:''}</button>`}).join('')}</div>`}
+      const cl=closedOn(d);return `<button class="mday ${D(d).getMonth()!==a.getMonth()?'out':''} ${d===TODAY?'today':''} ${cl?'closed':''}" data-action="calDay" data-id="${d}" aria-label="${fmtShort(d)}, ${cl?'practice closed, ':''}${aps.length} appointments"><span class="dn">${D(d).getDate()}</span>${cl?'<span class="clos">Closed</span>':''}${aps.slice(0,2).map(x=>`<span class="ap">${hm(x.start)} ${esc(pat(x.pid).n.split(' ')[1])}</span>`).join('')}${aps.length>2?`<span class="more">+${aps.length-2} more</span>`:aps.length&&DEV==='mobile'?`<span class="more">${aps.length}</span>`:''}</button>`}).join('')}</div>`}
   else if(c.mode==='week'){const m=monday(c.anchor),days=Array.from({length:DEV==='tablet'?2:5},(_,k)=>addDays(DEV==='tablet'?c.anchor:m,k));
-    body=`<div class="week" style="grid-template-columns:56px repeat(${days.length},minmax(0,1fr))"><div class="wcolh"></div>${days.map(d=>`<div class="wcolh ${d===TODAY?'today':''}">${fmtShort(d).slice(0,-4)}</div>`).join('')}${timeAxis()}${days.map(d=>`<div class="wcol">${dayCol(d)}</div>`).join('')}</div>`}
-  else{const provs=['li','kb'];body=`<div class="week" style="grid-template-columns:56px repeat(2,minmax(0,1fr))"><div class="wcolh"></div>${provs.map(p=>`<div class="wcolh">${staff(p).n}</div>`).join('')}${timeAxis()}${provs.map(p=>`<div class="wcol">${dayCol(c.anchor,p)}</div>`).join('')}</div>`}
+    body=`<div class="week" style="grid-template-columns:56px repeat(${days.length},minmax(0,1fr))"><div class="wcolh"></div>${days.map(d=>`<div class="wcolh ${d===TODAY?'today':''}">${fmtShort(d).slice(0,-4)}${closedOn(d)?'<span class="clos">Closed</span>':''}</div>`).join('')}${timeAxis()}${days.map(d=>`<div class="wcol ${closedOn(d)?'closed':''}">${dayCol(d)}</div>`).join('')}</div>`}
+  else{const provs=['li','kb'];body=`<div class="week" style="grid-template-columns:56px repeat(2,minmax(0,1fr))"><div class="wcolh"></div>${provs.map(p=>`<div class="wcolh">${staff(p).n}</div>`).join('')}${timeAxis()}${provs.map(p=>`<div class="wcol ${closedOn(c.anchor)?'closed':''}">${dayCol(c.anchor,p)}</div>`).join('')}</div>`}
   const cnt=c.mode==='day'?APPTS.filter(a=>a.day===c.anchor).length:null;
   return `<div class="page">${head({title:'Practice Calendar',lead:'Appointments and scheduled activities. Synthetic demo data for two dentists.',
-    actions:`<div class="tabs" role="tablist" aria-label="Calendar view">${[['month','Month'],...(DEV==='mobile'?[]:[['week',DEV==='tablet'?'2 days':'Week']]),['day','Day']].map(([k,l])=>`<button class="tab" role="tab" aria-selected="${c.mode===k}" data-action="calMode" data-id="${k}">${l}</button>`).join('')}</div>`})}
+    actions:`<button class="btn" data-action="planClosure">${ic('cal')}Plan closure</button><div class="tabs" role="tablist" aria-label="Calendar view">${[['month','Month'],...(DEV==='mobile'?[]:[['week',DEV==='tablet'?'2 days':'Week']]),['day','Day']].map(([k,l])=>`<button class="tab" role="tab" aria-selected="${c.mode===k}" data-action="calMode" data-id="${k}">${l}</button>`).join('')}</div>`})}
   <div class="calhead"><div class="calnav"><button class="btn icon sm" data-action="calNav" data-dir="-1" aria-label="Previous">${ic('chevl')}</button><button class="btn sm" data-action="calToday">Today</button><button class="btn icon sm" data-action="calNav" data-dir="1" aria-label="Next">${ic('chev')}</button><b aria-live="polite">${calTitle()}</b></div>
     <div class="legend"><span><i style="background:var(--blue)"></i>Dr. L. Immerda</span><span><i style="background:var(--green)"></i>Dr. K. Brandt</span><span><i style="background:#722ED1"></i>New patient</span>${cnt!=null?`<span>${cnt} appointments</span>`:''}</div></div>
-  ${body}</div>`}
+  ${calClosureNote(c)}${body}</div>`}
+function calClosureNote(c){const a=c.mode==='month'?addDays(c.anchor,-40):addDays(c.anchor,-7),b=addDays(c.anchor,40);
+  const cl=CLOSURES.find(x=>!x.cancelled&&['planned','active'].includes(clStatus(x))&&x.from<=b&&x.to>=a);if(!cl)return '';
+  return `<div class="msg violet clb">${ic('cal')}<div class="bd"><b>${esc(cl.name)} · closed ${fmtShort(cl.from)} – ${fmtShort(cl.to)}.</b> ${cl.channels.length?`No new bookings on ${bookNames(cl.channels)}.`:'Online booking stays open.'}</div><button class="btn sm" data-action="openClosure" data-id="${cl.id}">Details</button></div>`}
 function apptDrawer(a){const p=pat(a.pid),r=REQUESTS.find(x=>x.appt===a.id);
   return `<div class="dh"><div><p class="eyebrow">${a.id} · ${fmtShort(a.day)}</p><h2 id="dtitle" tabindex="-1">${a.type}</h2><div class="acts" style="margin-top:8px">${pill(a.st==='completed'?'Completed':a.st==='cancelled'?'Cancelled':'Confirmed',a.st==='cancelled'?'muted':a.st==='completed'?'muted':'ok')}</div></div><button class="btn quiet icon" data-action="closeDrawer" aria-label="Close">${ic('x')}</button></div>
   <div class="db"><div class="dsec"><dl class="kv"><dt>Time</dt><dd>${hm(a.start)} – ${hm(a.start+a.dur)} (${a.dur} min)</dd><dt>Patient</dt><dd>${esc(p.n)}</dd><dt>Dentist</dt><dd>${staff(a.prov).n}</dd><dt>Room</dt><dd>${a.prov==='li'?'Treatment room 1':'Treatment room 2'}</dd>${r?`<dt>Booked from</dt><dd>${r.id}</dd>`:''}</dl></div>
@@ -1112,9 +1158,77 @@ function intCardHtml(k){const d=INTDEF[k],c=INT[k],errs=LOG[k].filter(e=>e.st===
     <dl class="kv" style="grid-template-columns:100px 1fr"><dt>Reads</dt><dd>${d.reads}</dd><dt>Writes</dt><dd>${d.writes}</dd><dt>Last sync</dt><dd>${when(c.sync)}</dd><dt>Events · 24 h</dt><dd>${LOG[k].filter(e=>e.at>NOW-864e5).length}</dd></dl>
     <div style="padding-top:18px;display:flex;gap:8px;margin-top:auto"><button class="btn primary" data-action="openInt" data-id="${k}">Open details</button>${syncBtn(k)}</div></section>`}
 const syncBtn=k=>`<button class="btn" data-action="syncInt" data-id="${k}" ${INT[k].busy?'aria-busy="true" disabled':''} ${INT[k].conn!=='connected'?'disabled':''}>${INT[k].busy?'<span class="spin" aria-hidden="true"></span>Syncing…':`${ic('sync')}Sync now`}</button>`;
-function integrationsView(){return `<div class="page">${head({title:'Integrations',lead:'Voiclinic coordinates two external systems. It does not replace them.'})}
-  <div class="msg violet">${ic('flask')}<div class="bd"><b>DEMO MODE.</b> Both integrations are simulated in this prototype. No API endpoints, credentials or real patient data are used. The simulation logic is isolated so a backend can replace it.</div></div>
+
+/* ---- Closure UI ---- */
+function closureBanner(){const c=CLOSURES.filter(x=>!x.cancelled).sort((a,b)=>a.from<b.from?-1:1).find(x=>clStatus(x)!=='ended')||null;
+  const back=CLOSURES.find(x=>x.back),q=REQUESTS.filter(r=>r.closure&&isOpenReq(r));
+  if(back&&q.length){const none=q.filter(r=>!r.owner).length;
+    return `<div class="msg info clb">${ic('inbox')}<div class="bd"><b>First day back after ${esc(back.name)}.</b> ${q.length} ${q.length===1?'request':'requests'} arrived during the closure${none?`, ${none} without an owner`:', each with an owner'}.</div><button class="btn sm" data-action="closureReqs">Open queue</button></div>`}
+  if(!c)return '';const st=clStatus(c),tk=c.tasks.map(id=>TASKS.find(t=>t.id===id)).filter(Boolean),left=tk.filter(t=>t.status!=='done').length;
+  return `<div class="msg ${st==='active'?'warn':'violet'} clb">${ic('cal')}<div class="bd"><b>${st==='active'?`Closed until ${fmtShort(c.to)}`:`${esc(c.name)} · ${fmtShort(c.from)} – ${fmtShort(c.to)}`}.</b> ${c.channels.length?`No new bookings on ${bookNames(c.channels)}`:'Online booking stays open'} · ${left?`${left} of ${tk.length} ${tk.length===1?'appointment':'appointments'} still to rebook`:'every affected appointment rebooked'} · Urgent cases: ${esc(c.sn)}.</div><button class="btn sm" data-action="openClosure" data-id="${c.id}">Details</button></div>`}
+function bookCardHtml(k){const d=BOOKDEF[k],on=BOOK[k].conn==='connected',bl=CLOSURES.filter(c=>c.channels.includes(k)&&['planned','active'].includes(clStatus(c)));
+  return `<section class="card"><div class="irow"><span class="ibox">${d.abbr}</span><div class="bd"><h3>${d.name}</h3><p class="t2" style="margin:2px 0 0">${d.kind}</p></div>${pill('Simulated','violet')}</div>
+    <div class="acts" style="margin:14px 0 12px">${on?pill('Connected','ok'):pill('Not connected','muted')}${bl.map(c=>pill(`Blocked ${fmtShort(c.from).slice(5)} – ${fmtShort(c.to).slice(5)}`,'warn')).join('')}</div>
+    <p class="cap" style="margin:0 0 14px">${d.note}</p>
+    <button class="btn sm" data-action="bookConn" data-id="${k}">${on?'Disconnect':`${ic('link')}Connect (demo)`}</button></section>`}
+function closureModal(m){const v=m.v,e=m.err||{},steps=['Closure period','Urgent cases','Patient notice','Review and publish'];
+  const top=`<p class="eyebrow">Step ${m.step} of 4 · ${steps[m.step-1]}</p><h2 id="mh">Plan a practice closure</h2><div class="clsteps" aria-hidden="true">${steps.map((s,i)=>`<i class="${i<m.step?'on':''}"></i>`).join('')}</div>`;
+  const back=m.step>1?`<button class="btn" type="button" data-action="closureBack">Back</button>`:`<button class="btn" type="button" data-action="closeModal" id="mfirst">Cancel</button>`;
+  if(m.step===1){const ok=v.from&&v.to&&v.to>=v.from,aps=ok?apptsIn(v.from,v.to):[],ov=ok&&CLOSURES.find(c=>!c.cancelled&&clStatus(c)!=='ended'&&v.from<=c.to&&c.from<=v.to),on=bookOn();
+    return `${top}<p>Enter the dates once. Online booking, rebooking tasks and the patient notice all follow from them.</p><form class="grid2" data-form="closure1" novalidate>
+      <div class="field" style="grid-column:1/-1"><label for="cl-name">Name <em>(internal)</em></label><input id="cl-name" name="name" value="${esc(v.name)}" data-clv="name"></div>
+      <div class="field"><label for="cl-from">First closed day</label><input id="cl-from" type="date" name="from" value="${v.from||''}" min="${TODAY}" data-clv="from" ${e.from?'aria-invalid="true"':''}></div>
+      <div class="field"><label for="cl-to">Last closed day</label><input id="cl-to" type="date" name="to" value="${v.to||''}" min="${v.from||TODAY}" data-clv="to" ${e.to?'aria-invalid="true"':''}></div>
+      ${e.msg?`<p class="ferr" style="grid-column:1/-1">${ic('err')}${e.msg}</p>`:''}
+      <div class="card soft cl-sum" style="grid-column:1/-1" aria-live="polite">${ok?`
+        <p><span><b>${wdCount(v.from,v.to)} working ${wdCount(v.from,v.to)===1?'day':'days'}</b> · back on ${fmtShort(nextWd(v.to))}</span></p>
+        <p>${aps.length?`${ic('alert')}<span><b>${aps.length} booked ${aps.length===1?'appointment':'appointments'}</b> in this period. Each becomes a rebooking task; none is cancelled automatically.</span>`:`${ic('check')}<span>No booked appointments in this period.</span>`}</p>
+        <p>${on.length?`${ic('link')}<span>New online bookings will be blocked on ${bookNames(on)}.</span>`:`${ic('info')}<span>No booking channel is connected. Online booking stays open.</span>`}</p>
+        ${ov?`<p class="ferr">${ic('err')}<span>Overlaps with ${esc(ov.name)} (${fmtShort(ov.from)} – ${fmtShort(ov.to)}).</span></p>`:''}`:`<p class="t2">Choose both dates to see booked appointments and affected channels.</p>`}</div>
+      <div class="acts" style="grid-column:1/-1;margin-top:6px">${back}<button class="btn primary" type="submit">Continue</button></div></form>`}
+  if(m.step===2){return `${top}<p>Patients must be able to reach someone. Name the practice that covers urgent cases and confirm it with them first.</p><form class="grid2" data-form="closure2" novalidate>
+      ${SUBS.length?`<div class="field" style="grid-column:1/-1"><label for="cl-pick">Covered before by</label><select id="cl-pick" data-clsub>${['<option value="">Enter a different practice</option>',...SUBS.map((s,i)=>`<option value="${i}" ${v.sn===s.n?'selected':''}>${esc(s.n)}</option>`)].join('')}</select></div>`:''}
+      <div class="field" style="grid-column:1/-1"><label for="cl-sn">Substitute practice</label><input id="cl-sn" name="sn" value="${esc(v.sn||'')}" ${e.sn?'aria-invalid="true" aria-describedby="e-sn"':''}>${e.sn?`<p class="ferr" id="e-sn">${ic('err')}${e.sn}</p>`:''}</div>
+      <div class="field"><label for="cl-sp">Phone</label><input id="cl-sp" name="sphone" type="tel" value="${esc(v.sphone||'')}" ${e.sphone?'aria-invalid="true"':''}>${e.sphone?`<p class="ferr">${ic('err')}Enter a phone number patients can call.</p>`:''}</div>
+      <div class="field"><label for="cl-sa">Address <em>(optional)</em></label><input id="cl-sa" name="saddr" value="${esc(v.saddr||'')}"></div>
+      <label class="check boxed" style="grid-column:1/-1"><input type="checkbox" name="confirmed" ${v.confirmed?'checked':''}><span>I confirmed the cover with this practice<small>Only confirmed contacts appear in a patient notice.</small></span></label>
+      ${e.confirmed?`<p class="ferr" style="grid-column:1/-1">${ic('err')}Confirm the cover before patients see this contact.</p>`:''}
+      <div class="acts" style="grid-column:1/-1;margin-top:6px">${back}<button class="btn primary" type="submit">Continue</button></div></form>`}
+  if(m.step===3){return `${top}<p>One text, shown the same way everywhere. Edit it if you need to; the substitute must stay in it.</p><form class="grid2" data-form="closure3" novalidate>
+      <div class="field" style="grid-column:1/-1"><label for="cl-notice">Patient notice</label><textarea id="cl-notice" name="notice" rows="6" ${e.notice?'aria-invalid="true"':''}>${esc(v.notice||noticeText(v))}</textarea>${e.notice?`<p class="ferr">${ic('err')}${e.notice}</p>`:''}</div>
+      <div class="card soft" style="grid-column:1/-1"><p class="sect" style="margin:0 0 8px">Where it appears</p><ul class="cl-where">${bookOn().map(k=>`<li>${ic('check')}${BOOKDEF[k].name} profile <span class="t2">· simulated</span></li>`).join('')}<li>${ic('file')}Practice website <span class="t2">· copy the text</span></li><li>${ic('phone')}Phone announcement <span class="t2">· copy the text</span></li></ul></div>
+      <div class="acts" style="grid-column:1/-1;margin-top:6px">${back}<button class="btn primary" type="submit">Continue</button></div></form>`}
+  const aps=apptsIn(v.from,v.to),on=bookOn();
+  return `${top}<p>Check what happens when you publish.</p><ul class="cl-review">
+      <li>${ic('cal')}<div><b>${esc(v.name)} · ${fmtShort(v.from)} – ${fmtShort(v.to)}</b><span>Back on ${fmtShort(nextWd(v.to))}. The block ends on its own.</span></div></li>
+      <li>${ic('link')}<div><b>${on.length?'No new bookings':'Bookings stay open'}</b><span>${on.length?`On ${bookNames(on)}, from ${fmtShort(v.from)} to ${fmtShort(v.to)}.`:'No booking channel is connected. Connect one in Integrations or block it manually.'}</span></div></li>
+      <li>${ic('tasks')}<div><b>${aps.length} rebooking ${aps.length===1?'task':'tasks'}</b><span>${aps.length?'One per booked appointment, assigned to you. Appointments stay booked until a person moves them.':'Nothing to rebook.'}</span></div></li>
+      <li>${ic('phone')}<div><b>Urgent cases: ${esc(v.sn)}</b><span>${esc(v.sphone)} · confirmed by you</span></div></li>
+      <li>${ic('alert')}<div><b>116117 is not connected</b><span>A reminder task is created: block recurring 116117 slots in the KV portal yourself.</span></div></li></ul>
+    <div class="msg violet dsec">${ic('flask')}<div class="bd">Demo mode: booking channels are simulated. No portal is contacted.</div></div>
+    <div class="acts">${back}<button class="btn primary" data-action="closurePublish">${ic('send')}Publish closure</button></div>`}
+function closureDrawer(c){const st=clStatus(c),tk=c.tasks.map(id=>TASKS.find(t=>t.id===id)).filter(Boolean),done=tk.filter(t=>t.status==='done').length,live=['planned','active'].includes(st);
+  return `<div class="dh"><div><p class="eyebrow">${c.id} · Practice closure</p><h2 id="dtitle" tabindex="-1">${esc(c.name)}</h2><div class="acts" style="margin-top:8px">${pill(...CLST[st])}</div></div><button class="btn quiet icon" data-action="closeDrawer" aria-label="Close">${ic('x')}</button></div>
+  <div class="db"><div class="dsec"><dl class="kv"><dt>Closed</dt><dd>${fmtShort(c.from)} – ${fmtShort(c.to)}</dd><dt>Back on</dt><dd>${fmtShort(nextWd(c.to))}</dd><dt>Published</dt><dd>${when(c.publishedAt)} by ${staff(c.by).n}</dd></dl></div>
+    <div class="dsec"><h3>Online booking</h3>${Object.keys(BOOKDEF).map(k=>`<div class="cl-ch"><span>${BOOKDEF[k].name}</span>${c.channels.includes(k)?pill(live?'No new bookings':'Reopened','ok'):pill('Not connected · block manually','muted')}</div>`).join('')}<div class="cl-ch"><span>116117</span>${pill('Reminder task','muted')}</div></div>
+    <div class="dsec"><h3>Urgent cases</h3><p style="margin:0"><b>${esc(c.sn)}</b><br><span class="t2">${esc(c.sphone)}${c.saddr?` · ${esc(c.saddr)}`:''}</span></p></div>
+    <div class="dsec"><h3>Rebooking · ${done} of ${tk.length} done</h3>${tk.length?tk.map(t=>`<button class="cl-task" data-action="openTask" data-id="${t.id}">${t.status==='done'?ic('checkc'):ic('clock')}<span>${esc(t.title.replace(/^Rebook /,''))}</span>${pill(...TST[t.status])}</button>`).join(''):'<p class="t2" style="margin:0">No booked appointments were affected.</p>'}</div>
+    <div class="dsec"><h3>Patient notice</h3><p class="cl-notice">${esc(c.notice)}</p></div>
+    ${live?`<div class="msg violet dsec">${ic('flask')}<div class="bd">Demo: jump to the first working day after the closure.<button class="btn sm" data-action="simBackDay" data-id="${c.id}" style="margin-top:8px">Simulate first day back</button></div></div>`:''}</div>
+  ${live?`<div class="df"><button class="btn" data-action="endClosure" data-id="${c.id}">${st==='planned'?'Cancel closure':'End closure now'}</button><button class="btn primary" data-action="extendClosure" data-id="${c.id}">${ic('cal')}Extend</button></div>`:''}`}
+function extendModal(m){const c=CLOSURES.find(x=>x.id===m.id),e=m.err;
+  return `<h2 id="mh">Extend ${esc(c.name)}</h2><p>Currently closed until ${fmtShort(c.to)}. The booking block and the notice follow the new date.</p><form class="grid2" data-form="extend" novalidate>
+    <div class="field" style="grid-column:1/-1"><label for="ex-to">New last closed day</label><input id="ex-to" type="date" name="to" value="${m.to||addDays(c.to,1)}" min="${addDays(c.to,1)}" data-autofocus></div>
+    ${e?`<p class="ferr" style="grid-column:1/-1">${ic('err')}${e}</p>`:''}
+    <div class="acts" style="grid-column:1/-1;margin-top:6px"><button class="btn" type="button" data-action="closeModal" id="mfirst">Cancel</button><button class="btn primary" type="submit">${ic('check')}Extend closure</button></div></form>`}
+const BACK_REQ=[['P-1003','Appointment request','web','Normal','Is the practice open again? I would like a check-up this month.'],
+  ['P-1009','General inquiry','phone','High','Toothache since the weekend. The substitute practice treated me and asked me to follow up with you.'],
+  ['P-1006','Document request','mail','Low','Could you send me a copy of my last invoice?']];
+function integrationsView(){return `<div class="page">${head({title:'Integrations',lead:'Voiclinic coordinates intake, the practice system and online booking. It does not replace them.'})}
+  <div class="msg violet">${ic('flask')}<div class="bd"><b>DEMO MODE.</b> All integrations are simulated in this prototype. No API endpoints, credentials or real patient data are used. The simulation logic is isolated so a backend can replace it.</div></div>
   <div class="body two" style="grid-template-columns:1fr 1fr">${intCardHtml('dociq')}${intCardHtml('tomedo')}</div>
+  <h2 class="sect" style="margin:8px 0 0">Online booking</h2><p class="t2" style="margin:-4px 0 0">Used when the practice closes: one closure blocks new bookings on every connected channel.</p>
+  <div class="body two" style="grid-template-columns:repeat(3,minmax(0,1fr))">${Object.keys(BOOKDEF).map(bookCardHtml).join('')}</div>
   <section class="card"><h3 style="margin-bottom:12px">How data flows</h3>
     <div class="pipe" style="grid-template-columns:repeat(4,minmax(0,1fr))">${[['Website request','Lands in Patient Requests'],['DOC-IQ intake','Patient fills forms; webhook on completion'],['Staff review','Every document checked by a person'],['tomedo transfer','Match, write, verify by reading back']].map(([a,b],k)=>`<div><span class="t2">0${k+1}</span><b style="font-size:15px;margin:2px 0">${a}</b><span>${b}</span></div>`).join('')}</div></section>
   </div>`}
@@ -1256,10 +1370,12 @@ function modal(){const m=S.modal;if(!m)return '';const wrap=(h,cls='')=>`<div cl
       <div class="field"><label for="cb-owner">Owner</label><select id="cb-owner" name="owner">${staffOpts(ME,true)}</select></div>
       <label class="check boxed" style="grid-column:1/-1"><input type="checkbox" name="clinical"><span>Clinical question<small>Routed to a dentist. Voiclinic gives no medical answers.</small></span></label>
       <div class="acts" style="grid-column:1/-1;margin-top:6px"><button class="btn" type="button" data-action="closeModal" id="mfirst">Cancel</button><button class="btn primary" type="submit">${ic('plus')}Add callback</button></div></form>`)}
+  if(m.type==='closure')return wrap(closureModal(m),'wide');
+  if(m.type==='extend')return wrap(extendModal(m));
   if(m.type==='confirm')return wrap(`<h2 id="mh">${m.title}</h2><p>${m.text}</p><div class="acts"><button class="btn" data-action="closeModal" id="mfirst">Cancel</button><button class="btn primary" data-action="confirmOk">${m.ok}</button></div>`);
   return ''}
 function drawer(){const d=S.drawer;if(!d)return '';
-  const body=d.type==='task'?taskDrawer(TASKS.find(t=>t.id===d.id)):d.type==='cb'?cbDrawer(CALLBACKS.find(c=>c.id===d.id)):apptDrawer(APPTS.find(a=>a.id===d.id));
+  const body=d.type==='closure'?closureDrawer(CLOSURES.find(c=>c.id===d.id)):d.type==='task'?taskDrawer(TASKS.find(t=>t.id===d.id)):d.type==='cb'?cbDrawer(CALLBACKS.find(c=>c.id===d.id)):apptDrawer(APPTS.find(a=>a.id===d.id));
   return `<div class="scrim" data-action="closeDrawer"></div><aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle">${body}</aside>`}
 
 /* =====================================================================
@@ -1267,7 +1383,7 @@ function drawer(){const d=S.drawer;if(!d)return '';
    ===================================================================== */
 const VIEWS={dashboard:dashboardView,requests:requestsView,request:requestView,tasks:tasksView,patients:patientsView,patient:patientView,calendar:calendarView,integrations:integrationsView,integration:integrationView,analytics:analyticsView,settings:settingsView,more:moreView};
 const app=document.getElementById('app'),stage=document.getElementById('stage');
-const DEVS={desktop:[1600,900],tablet:[834,1194],mobile:[390,844]};
+const DEVS={desktop:[1600,900],tablet:[834,1194]}; /* mobile view removed from the prototype */
 let DEV=(location.hash.replace('#','')||'desktop');if(!DEVS[DEV])DEV='desktop';
 function fit(){const [w,h]=DEVS[DEV];const padd=DEV==='desktop'?16:40;const s=Math.min((innerWidth-padd)/w,(innerHeight-64-padd)/h,DEV==='desktop'?10:1.25);stage.style.setProperty('--s',s);
   stage.classList.toggle('dev-tablet',DEV==='tablet');stage.classList.toggle('dev-mobile',DEV==='mobile');
@@ -1367,6 +1483,22 @@ document.addEventListener('click',async e=>{
     case 'cbMessage':{const c=CALLBACKS.find(x=>x.id===id);c.attempts.push({at:Date.now(),by:ME,r:'Message sent (demo)'});c.status='waiting';toast('Message sent to the patient (demo)');break}
     case 'cbReopen':{const c=CALLBACKS.find(x=>x.id===id);c.status='open';c.due=Date.now()+H;toast('Callback reopened');break}
     case 'newCb':S.modal={type:'cb'};break;
+    case 'planClosure':{const nm=(x=>{while(D(x).getDay()!==1)x=addDays(x,1);return x})(addDays(TODAY,30));S.drawer=null;S.modal={type:'closure',step:1,v:{name:'Practice holiday',from:nm,to:addDays(nm,4),notice:'',sn:SUBS[0].n,sphone:SUBS[0].phone,saddr:SUBS[0].addr,confirmed:false}};break}
+    case 'closureBack':{const fm=document.querySelector('.modal form');if(fm){const fd=Object.fromEntries(new FormData(fm));Object.assign(S.modal.v,fd,{confirmed:!!fd.confirmed||(S.modal.step!==2&&S.modal.v.confirmed)})}S.modal.step--;S.modal.err=null;break}
+    case 'closurePublish':{const v=S.modal.v,c={id:uid('CL-',CLOSURES),name:v.name.trim()||'Practice holiday',from:v.from,to:v.to,sn:v.sn.trim(),sphone:v.sphone.trim(),saddr:(v.saddr||'').trim(),notice:v.notice,channels:bookOn(),publishedAt:Date.now(),by:ME,tasks:[]};
+      c.tasks=rebookTasks(c,apptsIn(c.from,c.to));const kv=addTask({title:`Block 116117 slots · ${fmtShort(c.from)} – ${fmtShort(c.to)}`,owner:ME,due:TODAY,prio:'Normal',closure:c.id,note:'116117 is not connected to Voiclinic. Block recurring slots in the KV portal so nobody is booked into the closure.'});c.tasks.push(kv.id);
+      CLOSURES.push(c);if(!SUBS.some(x=>x.n===c.sn))SUBS.push({n:c.sn,phone:c.sphone,addr:c.saddr});
+      act('t',`${c.name} published · ${fmtShort(c.from)} – ${fmtShort(c.to)}`);S.modal=null;S.drawer={type:'closure',id:c.id};toast(`${c.name} published. ${c.tasks.length-1} rebooking ${c.tasks.length===2?'task':'tasks'} created.`);break}
+    case 'openClosure':S.modal=null;S.drawer={type:'closure',id};break;
+    case 'extendClosure':S.modal={type:'extend',id};break;
+    case 'endClosure':{const c=CLOSURES.find(x=>x.id===id),pl=clStatus(c)==='planned';
+      S.modal={type:'confirm',title:pl?`Cancel ${esc(c.name)}?`:`End ${esc(c.name)} now?`,text:pl?`Online booking stays open on ${bookNames(c.channels)} (simulated) and the notice is removed. Open rebooking tasks are closed; the appointments stay booked.`:`Online booking opens again on ${bookNames(c.channels)} (simulated) and the notice is removed.`,ok:pl?'Cancel closure':'End closure',
+        fn:()=>{if(pl){c.cancelled=true;c.tasks.forEach(t=>{const tk=TASKS.find(x=>x.id===t);if(tk&&tk.status!=='done')tk.status='done'})}else c.ended=true;act('t',`${c.name} ${pl?'cancelled':'ended early'}`);toast(pl?'Closure cancelled':'Closure ended. Online booking is open again.')}};break}
+    case 'simBackDay':{const c=CLOSURES.find(x=>x.id===id);c.ended=true;c.back=true;
+      BACK_REQ.forEach(([pid,cat,src,prio,msg],k)=>REQUESTS.push({id:uid('R-',REQUESTS),pid,cat,src,prio,status:'new',owner:null,at:Date.now()-(k+1)*7*H,msg,closure:c.id}));
+      act('r',`Practice reopened after ${c.name} · ${BACK_REQ.length} requests from the closure`);S.drawer=null;S.rq.tab='closure';toast(`Demo: first day back. ${BACK_REQ.length} requests arrived during the closure.`);return go('dashboard')}
+    case 'closureReqs':S.rq.tab='closure';return go('requests');
+    case 'bookConn':{const b=BOOK[id];b.conn=b.conn==='connected'?'disconnected':'connected';toast(`${BOOKDEF[id].name} ${b.conn==='connected'?'connected':'disconnected'} (demo)`);break}
     case 'clearRq':Object.assign(S.rq,{q:'',cat:'',prio:'',owner:''});break;
     case 'clearPt':S.pt={q:'',type:'',intake:''};break;
     case 'tkTab':S.tk.tab=id;break;
@@ -1436,6 +1568,8 @@ document.addEventListener('change',e=>{const t=e.target,ds=t.dataset;
   if(ds.tfield){const tk=TASKS.find(x=>x.id===ds.id);tk[ds.tfield]=t.type==='checkbox'?t.checked:(t.value||null);if(ds.tfield==='due'&&!t.value)tk.due=TODAY;S.focus='#'+t.id;rerender();return}
   if(ds.taskdone){const tk=TASKS.find(x=>x.id===ds.taskdone);tk.status=t.checked?'done':'todo';toast(t.checked?`“${tk.title}” done`:'Task reopened');rerender();return}
   if(ds.docrev){pat(ds.docrev).intake.docs[+ds.k].reviewed=t.checked;S.focus=`[data-docrev="${ds.docrev}"][data-k="${ds.k}"]`;rerender();return}
+  if(ds.clv){S.modal.v[ds.clv]=t.value;if(ds.clv==='from'&&S.modal.v.to<t.value)S.modal.v.to=t.value;S.modal.err=null;S.focus='#'+t.id;rerender();return}
+  if('clsub' in ds){const x=SUBS[+t.value];Object.assign(S.modal.v,x?{sn:x.n,sphone:x.phone,saddr:x.addr}:{sn:'',sphone:'',saddr:''});S.modal.v.confirmed=false;S.focus='#cl-pick';rerender();return}
   if(ds.formK){const f=S.modal.forms;S.modal.forms=t.checked?[...f,ds.formK]:f.filter(x=>x!==ds.formK);S.focus=`[data-form-k="${ds.formK}"]`;rerender();return}
   if(ds.cbowner){CALLBACKS.find(x=>x.id===ds.cbowner).owner=t.value||null;toast('Owner updated');rerender();return}
   if(ds.notif){S.notif[ds.notif]=t.checked;toast('Notification preference saved');return}
@@ -1454,6 +1588,22 @@ document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,fd=Ob
   if(f.dataset.form==='cb'){const err={};if(!fd.pid)err.pid=1;if(!fd.reason.trim())err.reason=1;if(Object.keys(err).length){S.modal.err=err;rerender();return}
     const o=cbPromises()[+fd.when],c={id:uid('C-',CALLBACKS),pid:fd.pid,rid:null,reason:fd.reason.trim(),due:o[1],promised:o[0],owner:fd.clinical?'li':(fd.owner||null),clinical:!!fd.clinical,status:'open',attempts:[]};
     CALLBACKS.push(c);S.modal=null;act('r',`Callback promised to ${pat(c.pid).n} · ${o[0]}`);toast(`Callback added: ${o[0]}`);rerender();return}
+  if(f.dataset.form==='closure1'){const m=S.modal,v=Object.assign(m.v,fd);let msg='';
+    if(!v.from||!v.to)msg='Choose the first and the last closed day.';else if(v.from<TODAY)msg='The closure cannot start in the past.';else if(v.to<v.from)msg='The last day must be on or after the first day.';
+    else{const ov=CLOSURES.find(c=>!c.cancelled&&clStatus(c)!=='ended'&&v.from<=c.to&&c.from<=v.to);if(ov)msg=`Overlaps with ${ov.name}. Extend that closure instead.`}
+    if(msg){m.err={msg,from:1};rerender();return}m.err=null;v.notice='';m.step=2;rerender();return}
+  if(f.dataset.form==='closure2'){const m=S.modal,v=Object.assign(m.v,fd,{confirmed:!!fd.confirmed}),err={};
+    if(!v.sn.trim())err.sn='Name the practice that covers urgent cases.';else if(/116117|nearby|in der n(ä|ae)he|n(ä|ae)chste/i.test(v.sn))err.sn='Name a specific practice. A general referral to 116117 or “a practice nearby” is not enough.';
+    if(!v.sphone.trim())err.sphone=1;if(!v.confirmed)err.confirmed=1;
+    if(Object.keys(err).length){m.err=err;rerender();return}m.err=null;v.notice='';m.step=3;rerender();return}
+  if(f.dataset.form==='closure3'){const m=S.modal,v=m.v;v.notice=fd.notice.trim();
+    if(!v.notice||!v.notice.includes(v.sn.trim())){m.err={notice:`The notice must name ${v.sn.trim()}, the practice covering urgent cases.`};rerender();return}
+    m.err=null;m.step=4;rerender();return}
+  if(f.dataset.form==='extend'){const m=S.modal,c=CLOSURES.find(x=>x.id===m.id);m.to=fd.to;
+    if(!fd.to||fd.to<=c.to){m.err=`Choose a day after ${fmtShort(c.to)}.`;rerender();return}
+    const ov=CLOSURES.find(x=>x!==c&&!x.cancelled&&clStatus(x)!=='ended'&&c.from<=x.to&&x.from<=fd.to);if(ov){m.err=`Overlaps with ${ov.name}.`;rerender();return}
+    const add=apptsIn(addDays(c.to,1),fd.to);c.to=fd.to;c.notice=noticeText(c);c.tasks.push(...rebookTasks(c,add));
+    act('t',`${c.name} extended to ${fmtShort(c.to)}`);S.modal=null;toast(`Extended to ${fmtShort(c.to)}.${add.length?` ${add.length} more rebooking ${add.length===1?'task':'tasks'}.`:''}`);rerender();return}
   if(f.dataset.form==='invite'){const err={};if(!fd.n.trim())err.n=1;if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(fd.email))err.email=1;if(Object.keys(err).length){S.modal.err=err;S.modal.v=fd;rerender();return}
     STAFF.push({id:'u'+Date.now(),n:fd.n.trim(),r:fd.r,email:fd.email,twofa:false,pending:true});S.modal=null;toast(`Invitation sent to ${fd.email} (demo)`);rerender();return}
 });
